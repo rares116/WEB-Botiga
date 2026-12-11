@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechCore - El teu cistell</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="capcalera-principal">
+        <div class="contenidor nav-flex">
+            <a href="../index.html" class="marca-logo">Tech<span>Core</span></a>
+            <nav>
+                <ul class="llista-menu">
+                    <li><a href="../index.html">Inici</a></li>
+                    <li><a href="./processadors.html">Processadors</a></li>
+                    <li><a href="./contacte.html">Contacta'ns</a></li>
+                    <li><a href="./cistell.html" class="boto-cistell actiu-cistell">Cistell (3)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenidor">
+        <div class="titol-pagina">
+            <h1>El teu cistell</h1>
+            <p>Tens 3 productes al cistell.</p>
+        </div>
+
+        <div class="estructura-cistell">
+            <!-- Taula de productes -->
+            <div class="caixa-taula">
+                <table class="taula-cistell">
+                    <thead>
+                        <tr>
+                            <th>Producte</th>
+                            <th>Marca</th>
+                            <th>Quantitat</th>
+                            <th>Preu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Ryzen-X 7 8700 · 8 nuclis</strong> (CPU)</td>
+                            <td>NovaCore</td>
+                            <td>1</td>
+                            <td class="preu-taula">289 €</td>
+                        </tr>
+                        <tr>
+                            <td><strong>DDR5 32 GB (2x16) 6000 MHz</strong> (RAM)</td>
+                            <td>MemoPro</td>
+                            <td>1</td>
+                            <td class="preu-taula">119 €</td>
+                        </tr>
+                        <tr>
+                            <td><strong>SSD NVMe 1 TB · 7000 MB/s</strong> (SSD)</td>
+                            <td>FlashDrive</td>
+                            <td>2</td>
+                            <td class="preu-taula">158 €</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Quadre de resum -->
+            <aside class="quadre-resum">
+                <h2>Resum de la comanda</h2>
+                <div class="fila-resum">
+                    <span>Subtotal</span>
+                    <span>566 €</span>
+                </div>
+                <div class="fila-resum">
+                    <span>Enviament</span>
+                    <span class="gratis">Gratis</span>
+                </div>
+                <div class="fila-resum total-final">
+                    <span>Total</span>
+                    <span>566 €</span>
+                </div>
+                <button type="button" class="boto-blau ample-total">Finalitza la compra</button>
+                <a href="./processadors.html" class="enllac-tornar">← Continua comprant</a>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 TechCore · Pàgina de pràctiques</p>
+    </footer>
+
+</body>
+
+</html>

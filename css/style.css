@@ -1,0 +1,346 @@
+/* 1. CONFIGURACIÓN BÁSICA */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #1f2937;
+    line-height: 1.5;
+}
+
+.contenidor {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.contenidor-estret {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* 2. MENÚ SUPERIOR */
+.capcalera-principal {
+    background-color: #111827;
+    padding: 15px 0;
+    border-bottom: 3px solid #2563eb;
+}
+
+.nav-flex {
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.marca-logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.marca-logo span {
+    color: #3b82f6;
+}
+
+.llista-menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.llista-menu a {
+    color: #d1d5db;
+    text-decoration: none;
+}
+
+.llista-menu a:hover,
+.llista-menu a.actiu {
+    color: white;
+    font-weight: bold;
+}
+
+.boto-cistell {
+    background-color: #2563eb;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 6px;
+}
+
+/* 3. BOTONES */
+.boto-blau {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boto-blau:hover {
+    background-color: #1d4ed8;
+}
+
+.boto-secundari {
+    background-color: #e5e7eb;
+    color: #374151;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.boto-eliminar {
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* 4. TARJETAS Y CONTENEDORES BLANCOS */
+.portada-dividida,
+.targeta-avantatge,
+.fila-categoria,
+.item-producte,
+.caixa-taula,
+.quadre-resum,
+.targeta-formulari {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* 5. PORTADA (INICI) */
+.portada-dividida {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.portada-text {
+    flex: 2;
+}
+
+.portada-text h1 {
+    margin: 10px 0;
+}
+
+.portada-text p {
+    color: #6b7280;
+    margin-bottom: 15px;
+}
+
+.insignia {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.caixa-promo {
+    background-color: #111827;
+    color: white;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.graella-avantatges {
+    display: flex;
+    gap: 15px;
+}
+
+.targeta-avantatge {
+    flex: 1;
+    border-left: 4px solid #2563eb;
+}
+
+.targeta-avantatge strong {
+    display: block;
+}
+
+.fila-categoria {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+    color: #1f2937;
+    max-width: 400px;
+    margin-top: 10px;
+}
+
+.icona-quadrada {
+    background-color: #2563eb;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* 6. PROCESSADORS */
+.titol-pagina {
+    margin-bottom: 20px;
+}
+
+.item-producte {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.imatge-cpu {
+    width: 100px;
+    height: 85px;
+    object-fit: contain;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+}
+
+.detalls-cpu {
+    flex: 1;
+}
+
+.etiqueta-marca {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.accio-cpu {
+    text-align: right;
+}
+
+.preu-gran {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* 7. CISTELL */
+.estructura-cistell {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.caixa-taula {
+    flex: 2;
+    padding: 0;
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #f3f4f6;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.quadre-resum {
+    flex: 1;
+}
+
+.fila-resum {
+    display: flex;
+    justify-content: space-between;
+    margin: 12px 0;
+}
+
+.total-final {
+    border-top: 1px solid #e5e7eb;
+    padding-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.ample-total {
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* 8. FORMULARI (CONTACTE) */
+.fila-doble {
+    display: flex;
+    gap: 15px;
+}
+
+.fila-doble div {
+    flex: 1;
+}
+
+.targeta-formulari label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.targeta-formulari input,
+.targeta-formulari select,
+.targeta-formulari textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+}
+
+.targeta-formulari input[type="radio"],
+.targeta-formulari input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+.grup-radio {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.accions-form {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* 9. PIE DE PÁGINA */
+footer {
+    background-color: #111827;
+    color: #9ca3af;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    font-size: 14px;
+}

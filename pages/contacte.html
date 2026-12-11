@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechCore - Contacta'ns</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="capcalera-principal">
+        <div class="contenidor nav-flex">
+            <a href="../index.html" class="marca-logo">Tech<span>Core</span></a>
+            <nav>
+                <ul class="llista-menu">
+                    <li><a href="../index.html">Inici</a></li>
+                    <li><a href="./processadors.html">Processadors</a></li>
+                    <li><a href="./contacte.html" class="actiu">Contacta'ns</a></li>
+                    <li><a href="./cistell.html" class="boto-cistell">Cistell (3)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenidor-estret">
+        <div class="titol-pagina centre">
+            <h1>Contacta'ns</h1>
+            <p>Tens algun dubte sobre un producte o una comanda? Escriu-nos i et respondrem en 24 hores.</p>
+        </div>
+
+        <form action="#" method="post" class="targeta-formulari">
+            <h3>Les teves dades</h3>
+            <div class="fila-doble">
+                <div>
+                    <label for="nom">Nom i cognoms</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+                <div>
+                    <label for="email">Correu electrònic</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+            </div>
+
+            <label for="telefon">Telèfon (opcional)</label>
+            <input type="tel" id="telefon" name="telefon" placeholder="9 xifres" pattern="[0-9]{9}">
+
+            <hr class="separador">
+
+            <h3>La teva consulta</h3>
+            <div class="fila-doble">
+                <div>
+                    <label for="motiu">Motiu del contacte</label>
+                    <select id="motiu" name="motiu">
+                        <option value="" disabled selected>Tria un motiu</option>
+                        <option value="producte">Dubte sobre un producte</option>
+                        <option value="comanda">Estat de la comanda</option>
+                        <option value="devolucio">Garantia o devolució</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="comanda">Número de comanda (opcional)</label>
+                    <input type="text" id="comanda" name="comanda" placeholder="Per exemple: TC-12345">
+                </div>
+            </div>
+
+            <label>Com prefereixes que et contestem?</label>
+            <div class="grup-radio">
+                <label><input type="radio" name="resposta" value="correu" checked> Pel correu</label>
+                <label><input type="radio" name="resposta" value="telefon"> Per telèfon</label>
+            </div>
+
+            <label for="missatge">Missatge</label>
+            <textarea id="missatge" name="missatge" rows="4"
+                placeholder="Explica'ns en què et podem ajudar..."></textarea>
+
+            <label class="check-privacitat">
+                <input type="checkbox" name="privacitat" required> He llegit i accepto la política de privacitat.
+            </label>
+
+            <div class="accions-form">
+                <button type="reset" class="boto-secundari">Esborra-ho tot</button>
+                <button type="submit" class="boto-blau">Envia el missatge</button>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026 TechCore · Pàgina de pràctiques</p>
+    </footer>
+
+</body>
+
+</html>
